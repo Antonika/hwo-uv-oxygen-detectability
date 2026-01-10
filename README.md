@@ -1,3 +1,6 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18203497.svg)](https://doi.org/10.5281/zenodo.18203497)
+
+
 # Detectability of Earth-like Atmospheres in Ultraviolet Transmission Spectroscopy  
 ## A Physical Modeling Framework for the Habitable Worlds Observatory (HWO)
 
