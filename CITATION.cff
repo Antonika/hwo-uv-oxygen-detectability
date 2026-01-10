@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "Detectability of Earth-like Atmospheres in Ultraviolet Transmission Spectroscopy"
+message: "If you use this software, please cite it as below."
+authors:
+  - family-names: Shapovalova
+    given-names: Antonika
+version: 1.0.0
+doi: 10.5281/zenodo.18203497
+license: MIT
+repository-code: https://github.com/Antonika/hwo-uv-oxygen-detectability
